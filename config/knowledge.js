@@ -113,7 +113,7 @@ généralement vers le bas du formulaire avant la validation.
 
 -- BETWINNER --
 Lien d'inscription :
-https://bwredir.com/2sfC?p=%2Fregistration%2F
+https://bwredir.com/377H?p=%2Fregistration%2F
 
 Emplacement du code :
 Le champ "Code promo" se trouve dans le formulaire d'inscription.
