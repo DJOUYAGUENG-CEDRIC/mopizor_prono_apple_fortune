@@ -103,6 +103,14 @@ Emplacement du code :
 Dans le formulaire d'inscription, rechercher l'option "J'ai un code promo"
 et saisir le code LTM5 avant de valider.
 
+
+-- BETWINNER --
+Lien d'inscription :
+https://bwredir.com/377H?p=%2Fregistration%2F
+
+Emplacement du code :
+Le champ "Code promo" se trouve dans le formulaire d'inscription.
+
 -- LINEBET --
 Lien d'inscription :
 https://lb-aff.com/L?tag=d_3516967m_66803c_apk1&site=3516967&ad=66803
@@ -111,12 +119,6 @@ Emplacement du code :
 Le champ "Code promotionnel" se trouve dans le formulaire d'inscription,
 généralement vers le bas du formulaire avant la validation.
 
--- BETWINNER --
-Lien d'inscription :
-https://bwredir.com/377H?p=%2Fregistration%2F
-
-Emplacement du code :
-Le champ "Code promo" se trouve dans le formulaire d'inscription.
 
 -- MEGAPARI --
 Lien d'inscription :
