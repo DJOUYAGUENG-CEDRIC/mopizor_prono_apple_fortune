@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import Header from '@/components/Header';
 import ChatBubble from '@/components/ChatBubble';
 import AudioMessage from '@/components/AudioMessage';
+import QuickReplies from '@/components/QuickReplies';
 import PlatformsCard from '@/components/PlatformsCard';
 import ChatInput from '@/components/ChatInput';
 import { WELCOME_MESSAGE, AUDIO_URL } from '@/lib/config';
@@ -68,42 +69,45 @@ export default function Page() {
   };
 
   return (
-    <div
-      className="flex flex-col h-screen max-w-md mx-auto overflow-hidden"
-      style={{ background: '#fef2f2', color: '#7f1d1d' }}
-    >
-      <Header />
-
-      <main
-        className="flex-1 overflow-y-auto min-h-0 px-3 py-4 space-y-3"
-        style={{ background: '#fef2f2' }}
-      >
-        <ChatBubble sender="assistant" text={WELCOME_MESSAGE} />
-        <AudioMessage src={AUDIO_URL} />
-
-        {messages.map((msg) => (
-          <ChatBubble key={msg.id} sender={msg.sender} text={msg.text} />
-        ))}
-
-        {isLoading && (
-          <ChatBubble sender="assistant">
-            <span className="flex gap-1 items-center py-0.5">
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:0ms]"   style={{ background: '#dc2626' }} />
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:150ms]" style={{ background: '#dc2626' }} />
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:300ms]" style={{ background: '#dc2626' }} />
-            </span>
-          </ChatBubble>
-        )}
-
-        <div ref={bottomRef} />
-      </main>
-
+    <div className="fixed inset-0 flex justify-center overflow-hidden">
       <div
-        className="shrink-0 border-t"
-        style={{ background: '#ffffff', borderColor: '#fecaca' }}
+        className="flex flex-col w-full max-w-md h-full overflow-hidden"
+        style={{ background: '#fef2f2', color: '#7f1d1d' }}
       >
-        <PlatformsCard />
-        <ChatInput onSend={handleSend} disabled={isLoading} />
+        <Header />
+
+        <main
+          className="flex-1 overflow-y-auto min-h-0 px-3 py-4 space-y-3"
+          style={{ background: '#fef2f2' }}
+        >
+          <ChatBubble sender="assistant" text={WELCOME_MESSAGE} />
+          <AudioMessage src={AUDIO_URL} />
+          <QuickReplies onSend={handleSend} disabled={isLoading} />
+
+          {messages.map((msg) => (
+            <ChatBubble key={msg.id} sender={msg.sender} text={msg.text} />
+          ))}
+
+          {isLoading && (
+            <ChatBubble sender="assistant">
+              <span className="flex gap-1 items-center py-0.5">
+                <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:0ms]"   style={{ background: '#dc2626' }} />
+                <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:150ms]" style={{ background: '#dc2626' }} />
+                <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:300ms]" style={{ background: '#dc2626' }} />
+              </span>
+            </ChatBubble>
+          )}
+
+          <div ref={bottomRef} />
+        </main>
+
+        <div
+          className="shrink-0 border-t"
+          style={{ background: '#ffffff', borderColor: '#fecaca' }}
+        >
+          <PlatformsCard />
+          <ChatInput onSend={handleSend} disabled={isLoading} />
+        </div>
       </div>
     </div>
   );
