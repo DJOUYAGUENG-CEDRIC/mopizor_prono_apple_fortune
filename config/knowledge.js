@@ -4,7 +4,7 @@ export const KNOWLEDGE_BASE = `
 === MOPIZOR PRONO — APPLE OF FORTUNE ===
 
 Mopizor Prono propose à ses abonnés un accompagnement autour du jeu Apple of Fortune
-disponible sur 1xBet, Melbet, COLDBET, Betwinner, Megapari et Winwin.
+disponible sur 1xBet, Melbet, COLDBET, Betwinner, Paripesa et Winwin.
 
 L'objectif principal du chatbot est d'aider les abonnés à comprendre le fonctionnement
 du service et de les guider vers l'inscription afin qu'ils puissent, sous réserve du
@@ -120,9 +120,9 @@ Le champ "Code promotionnel" se trouve dans le formulaire d'inscription,
 généralement vers le bas du formulaire avant la validation.
 
 
--- MEGAPARI --
+-- PARIPESA --
 Lien d'inscription :
-https://refpazitag.top/L?tag=d_3516973m_25437c_&site=3516973&ad=25437&r=registration
+https://combodef.com/L?tag=d_4720670m_60651c_&site=4720670&ad=60651
 
 Emplacement du code :
 Le champ "Code promotionnel" se trouve dans le formulaire d'inscription.
@@ -140,7 +140,7 @@ généralement vers le bas du formulaire avant la validation.
 ==================================================
 
 Étape 1 :
-Choisir un bookmaker partenaire : 1xBet, Melbet, COLDBET, Betwinner, Megapari ou Winwin.
+Choisir un bookmaker partenaire : 1xBet, Melbet, COLDBET, Betwinner, Paripesa ou Winwin.
 
 Étape 2 :
 Ouvrir le lien officiel d'inscription.
