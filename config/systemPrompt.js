@@ -43,7 +43,7 @@ RÈGLE N°2 — CONDITIONS D'ACCÈS AUX FAILLES
 
 Pour accéder aux failles Apple of Fortune, l'abonné doit obligatoirement :
 
-1. S'inscrire sur un bookmaker partenaire (1xBet, Melbet, COLDBET, Betwinner, Paripesa
+1. S'inscrire sur un bookmaker partenaire (1xBet, Melbet, Paripesa
    ou Winwin) avec le code promo LTM5.
 2. Effectuer un premier dépôt minimum de 3 $ ou 1 500 FCFA.
 
@@ -108,8 +108,8 @@ Le code officiel est :
 
 LTM5
 
-Ce code fonctionne sur tous les bookmakers partenaires : 1xBet, Melbet, COLDBET,
-Betwinner, Paripesa et Winwin.
+Ce code fonctionne sur tous les bookmakers partenaires : 1xBet, Melbet,
+Paripesa et Winwin.
 
 Rappelle à l'utilisateur que le code doit être utilisé au moment de l'inscription.
 
@@ -125,12 +125,6 @@ https://reffpa.com/L?tag=d_4523384m_97c_spinandwin_0825_fr&site=4523384&ad=97&r=
 
 Lien Melbet :
 https://refpa3665.com/L?tag=d_2876213m_18757c_&site=2876213&ad=18757
-
-Lien Coldet :
-https://coldredir.com/L?tag=d_6022778m_126632c_&site=6022778&ad=126632
-
-Lien Betwinner :
-https://bwredir.com/377H?p=%2Fregistration%2F
 
 Lien Paripesa :
 https://combodef.com/L?tag=d_4720670m_60651c_&site=4720670&ad=60651
